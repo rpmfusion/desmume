@@ -3,7 +3,7 @@
 
 Name: desmume
 Version: 0.9.13
-Release: 8%{?dist}
+Release: 9%{?dist}
 Summary: A Nintendo DS emulator
 License: GPL-2.0-or-later
 URL: http://desmume.org/
@@ -115,6 +115,9 @@ appstream-util validate-relax --nonet \
 
 
 %changelog
+* Sun Jul 27 2025 RPM Fusion Release Engineering <sergiomb@rpmfusion.org> - 0.9.13-9
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_43_Mass_Rebuild
+
 * Tue Jan 28 2025 RPM Fusion Release Engineering <sergiomb@rpmfusion.org> - 0.9.13-8
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_42_Mass_Rebuild
 
